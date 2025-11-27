@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+openai
+langchain
+langchain-community
+PyPDF2
+python-docx
+groq
